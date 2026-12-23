@@ -1,3 +1,7 @@
 {
-	
+	"PineappleCamIdle": "topleft",
+	"PineappleCamFlashed_body": "topleft",
+	"PineappleCamFlashed_hand": "topleft",
+	"PineappleCamFlashed_head": "topleft",
+	"PineappleChomper": "center"
 }

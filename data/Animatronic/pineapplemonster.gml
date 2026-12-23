@@ -1,7 +1,7 @@
 Name: "Pineapple Monster",
 Mechanic: "Will spawn pineapple that will drain power when touching your cursor at an increasing rate. Find him on the cameras and flash him with your flashlight if they start spawning too much",
 
-Tags: ["SupportsSkins", "HasSP"],
+Tags: ["SupportsSkins", "HasSP"], // Add Nonlethal
 
 SalvageSprite: #s("PineappleMonster_SalvageLoc"),
 Tile: #s("Tile_PineappleMonster"),
